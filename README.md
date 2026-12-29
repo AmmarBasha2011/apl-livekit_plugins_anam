@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة livekit_plugins_anam للغة APL
 
 مكتبة livekit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `livekit`.
